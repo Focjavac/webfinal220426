@@ -1,0 +1,92 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #4CAF50, #81C784);
+}
+
+/* Header */
+header{
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 32px;
+}
+
+header p{
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Contenedor */
+.container{
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+/* Tarjetas */
+.step{
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover tarjeta */
+.step:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+.step h2{
+    margin-top: 0;
+    color: #4CAF50;
+}
+
+/* Texto */
+.step p{
+    color: #555;
+}
+
+/* Links tipo botón */
+.step a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.step a:hover{
+    background-color: #45a049;
+}
+nav{
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #4CAF50;
+}
